@@ -1,0 +1,12 @@
+{
+    "ID":"8659387D7A5D4EE896F9FA3D0A588204",
+    "ActionKeyword":"e",
+    "Name":"Bookmarks Seacher(fix)",
+    "Description":"search",
+    "Author":"magicdmer",
+    "Version":"1.1.0",
+    "Language":"python",
+    "Website":"https://github.com/magicdmer/Wox.Plugin.BookmarkSearcher",
+    "IcoPath":"Images\\app.ico",
+    "ExecuteFileName":"main.py"
+}
